@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Generated outputs
+sessions/
+runs/
+outputs/
+*.mp4
+*.avi
+*.mov
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
